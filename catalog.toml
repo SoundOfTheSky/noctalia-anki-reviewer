@@ -1,0 +1,4 @@
+[[plugin]]
+id = "soundofthesky/anki-reviewer"
+name = "Anki Reviewer"
+plugin_api = 42
