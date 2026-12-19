@@ -1,4 +1,11 @@
 [[plugin]]
 id = "soundofthesky/anki-reviewer"
 name = "Anki Reviewer"
+version = "1.0.0"
+author = "SoundOfTheSky"
+license = "MIT"
+icon = "cards"
+description = "Review Anki cards from the bar. Builds its own queue from the decks you choose; Anki's reviewer never needs to be open."
+deprecated = false
 plugin_api = 42
+tags = ["study", "utility"]
